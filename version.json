@@ -1,21 +1,20 @@
 {
-  "version": "1.13.3",
-  "code": 76,
+  "version": "1.13.4",
+  "code": 77,
   "date": "2026-12-06",
-  "title": "下载进度不再卡在 0%",
+  "title": "回头看：过一阵问一句这笔钱值不值",
   "notes": [
-    "修掉下载进度和通知栏对不上的问题：系统下载器拿不到总大小时，改用清单里写的安装包大小来算百分比",
-    "连总大小也拿不到时，不再显示 0%，改成显示已下载的字节数",
-    "下载请求不再让服务端压缩传输，这样才有准确的总大小",
-    "线路排队约 10 秒没开始、或字节数约 10 秒没涨，会自动停掉旧任务换下一条线路",
-    "换线路前先停掉旧任务，通知栏里不再留一堆进度各不相同的下载",
-    "系统把下载暂停时直接说明原因，不再干等"
+    "新功能「回头看」：超过大额阈值的支出过一阵会在首页问一句「这笔钱花得值吗」，点完就消失",
+    "设置里新增独立的「回头看」页：开关、天数可选 7 / 14 / 30 天（默认 14 天）、规则说明与统计",
+    "第一次打开会从 30~60 天前的账里挑一笔问一次，不用等两周就能看到",
+    "回答过的账在明细里带标记，账单报告里新增「回头看」一节",
+    "转账、余额校准和自动记的账不会问；不发通知、不追问理由、不给建议"
   ],
-  "file": "HOPE-v1.13.3-release.apk",
-  "size": 3367858,
-  "sha256": "6d059b78e8d3986f3ce4938581175f465916c0394f26132e6df463c1d6c27117",
+  "file": "HOPE-v1.13.4-release.apk",
+  "size": 3372452,
+  "sha256": "101830ebd8f4b436ad325d86df25b51c12ccc6c21f014809fb9a0e0a7fac76bc",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.13.3-release.apk",
-    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.13.3-release.apk"
+    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.13.4-release.apk",
+    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.13.4-release.apk"
   ]
 }

@@ -1,19 +1,18 @@
 {
-  "version": "1.12.4",
-  "code": 66,
+  "version": "1.12.5",
+  "code": 67,
   "date": "2026-12-06",
-  "title": "更新提醒与下载更好用",
+  "title": "列表滚动不再丢内容 · 账号移到设置页顶部",
   "notes": [
-    "每次打开应用都会查一次新版，不再是每天最多一次；查不到不出声，下次打开再试",
-    "你点了「稍后」，当天不再提醒",
-    "安装包改为应用内下载（用系统下载器），不走浏览器；一条线路失败自动换下一条",
-    "从后台回到前台时也会查一次（距上次超过一小时）"
+    "修掉明细列表上下滑动时上面的内容会丢、刷新不及时的问题",
+    "光感高光不再挂在明细列表与消费日历这类长滚动内容上，也不再强制提升合成层",
+    "账号卡片移到设置页最顶部：显示当前账号名与密码状态，点一下切换或管理"
   ],
-  "file": "HOPE-v1.12.4-release.apk",
-  "size": 3358610,
-  "sha256": "a77c2636971c0f0ee475d1cad05a122129829aaafebbfe26162b9adc9dd5b5b0",
+  "file": "HOPE-v1.12.5-release.apk",
+  "size": 3359306,
+  "sha256": "37e1c35cacc60cc79f1fa605e9681587f43277f0a384606ca51674d44f22b922",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.12.4-release.apk",
-    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.12.4-release.apk"
+    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.12.5-release.apk",
+    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.12.5-release.apk"
   ]
 }

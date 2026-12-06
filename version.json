@@ -1,20 +1,20 @@
 {
-  "version": "1.11.0",
-  "code": 61,
+  "version": "1.12.0",
+  "code": 62,
   "date": "2026-12-06",
-  "title": "主动提醒更新 · 关于页重做 · 预算起始日改按钮",
+  "title": "本机账号 · 界面光感特效 · 致谢页重做",
   "notes": [
-    "有新版本时主动提醒：启动后自动查一次，每天最多一次；查不到不打扰，可以在关于页关掉",
-    "关于页重做：加了标题栏与右上角关闭钮，版本号合成徽章，数据说明整理成「数据与隐私」四条",
-    "开发致谢名单与人员名字保持不变",
-    "预算起始日并入预算页（设置页不再重复），操作改成「−」「＋」按钮和「恢复自然月」快捷按钮",
-    "底部按钮主次分明：关闭是主操作，复制诊断信息是次要操作"
+    "新增本机账号：可以注册多个账号，各自的账本完全独立；账号、账本、密码都只存在这台手机上",
+    "设置 → 更多设置 → 账号：注册、切换、改名、设密码、退出登录、删除账号",
+    "原有账本自动挂到默认账号名下，不用做任何操作；升级前的原始数据另外保留一份",
+    "界面光感特效：玻璃高光随手机倾斜移动，可在外观设置里关掉",
+    "开发致谢独立成页：五位贡献者的名字、角色与那句话保持不变"
   ],
-  "file": "HOPE-v1.11.0-release.apk",
-  "size": 3343411,
-  "sha256": "004d49eb8bd03959ab82d19e2652389bee8d0ed0a3b22a4781ed0ad43bb7074c",
+  "file": "HOPE-v1.12.0-release.apk",
+  "size": 3353822,
+  "sha256": "f06b92a9a4191eda8da760114472416b5897e0f76d1fd05ae26cca6ca907f4c9",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.11.0-release.apk",
-    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.11.0-release.apk"
+    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.12.0-release.apk",
+    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.12.0-release.apk"
   ]
 }

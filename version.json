@@ -1,19 +1,19 @@
 {
-  "version": "1.12.7",
-  "code": 69,
+  "version": "1.12.8",
+  "code": 70,
   "date": "2026-12-06",
-  "title": "光感特效换成触摸微光",
+  "title": "安装界面打不开时把原因说清楚",
   "notes": [
-    "手指按到卡片上时，从触点泛起一圈柔光，松手后淡出",
-    "不再读取陀螺仪，也没有常驻动画循环：平时完全静止，不耗电，不会再闪或抖动",
-    "明细列表、消费日历这类长滚动内容本来就不参与，现在更不会受影响",
-    "设置页里的「光感特效」改名为「触摸微光」，开关状态和已保存的设置不用动"
+    "下载完成后先查「安装未知应用」权限：没有就弹窗说明，并给一个「去设置」按钮",
+    "在系统设置里打开权限后回到 HOPE，会自动继续安装，不用重新下载",
+    "真的拉不起安装界面时，对话框里直接显示具体原因，不再只有一句一闪而过的提示",
+    "已经下载好的包会被记住：下次点「下载」直接接着装，不重复消耗流量"
   ],
-  "file": "HOPE-v1.12.7-release.apk",
-  "size": 3363055,
-  "sha256": "e6afb9c05a99a816c0c3a79a3043bdf4c93977048d84c262a5ff643d9a9b2403",
+  "file": "HOPE-v1.12.8-release.apk",
+  "size": 3364511,
+  "sha256": "614ba76e814366b3c3012728b89c8941de1eb754fe4da628d5e464e5323dfd20",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.12.7-release.apk",
-    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.12.7-release.apk"
+    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.12.8-release.apk",
+    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.12.8-release.apk"
   ]
 }

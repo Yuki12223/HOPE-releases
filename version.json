@@ -1,20 +1,21 @@
 {
-  "version": "1.12.10",
-  "code": 72,
+  "version": "1.13.0",
+  "code": 73,
   "date": "2026-12-06",
-  "title": "安装被系统拦下时把路指明白",
+  "title": "账单报告重做 + 收支可以不计入预算",
   "notes": [
-    "拉起安装器后检查有没有真的跳走：被系统拦下时弹出引导，写明鸿蒙 + 卓易通要开哪个权限",
-    "下载进度显示在关于页「检查更新」那一行，不再只闪一句提示",
-    "下载线路全部失败时，逐条列出每条线路的原因，可选择用浏览器下载",
-    "下载 6 分钟没完成会提示去通知栏看进度，不再静默停止",
-    "重试最多 3 次，避免安装一直失败时弹窗关不掉"
+    "账单报告从一张图片改成可翻月份的报告页：概览、分类构成、大额支出 TOP5、账户支出、预算执行",
+    "报告概览新增记账天数、日均支出、储蓄率与支出环比",
+    "保存图片仍可用，图片内容与报告页一致",
+    "记账面板新增「不计入预算」开关：报销、代付这类钱不算进总预算和分类预算",
+    "不计入预算的记录在明细和报告里都有标记，预算页会说明被排除的笔数与金额",
+    "修掉报告标题多写一个月字的旧问题"
   ],
-  "file": "HOPE-v1.12.10-release.apk",
-  "size": 3369314,
-  "sha256": "32b8938a6851838886b32b90c1a14ac590bc77e9082d30536f4943a6db81bc30",
+  "file": "HOPE-v1.13.0-release.apk",
+  "size": 3373615,
+  "sha256": "355c3a1c580426914a672e667121c057005e9d392d8ca3bcd6732555ab594c13",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.12.10-release.apk",
-    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.12.10-release.apk"
+    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.13.0-release.apk",
+    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.13.0-release.apk"
   ]
 }

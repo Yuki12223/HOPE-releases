@@ -1,19 +1,20 @@
 {
-  "version": "1.10.0",
-  "code": 60,
+  "version": "1.11.0",
+  "code": 61,
   "date": "2026-12-06",
-  "title": "版本号改为 1.10，历史更新日志合并",
+  "title": "主动提醒更新 · 关于页重做 · 预算起始日改按钮",
   "notes": [
-    "版本号从 1.0.58 改为 1.10.0，之后在这个基础上继续迭代",
-    "此前 59 个版本的更新日志合并成一条，按 14 个功能模块分组，组内由新到旧",
-    "功能与数据没有任何变化，可直接覆盖安装",
-    "「设置 → 关于 → 检查更新」可以查到这个版本"
+    "有新版本时主动提醒：启动后自动查一次，每天最多一次；查不到不打扰，可以在关于页关掉",
+    "关于页重做：加了标题栏与右上角关闭钮，版本号合成徽章，数据说明整理成「数据与隐私」四条",
+    "开发致谢名单与人员名字保持不变",
+    "预算起始日并入预算页（设置页不再重复），操作改成「−」「＋」按钮和「恢复自然月」快捷按钮",
+    "底部按钮主次分明：关闭是主操作，复制诊断信息是次要操作"
   ],
-  "file": "HOPE-v1.10.0-release.apk",
-  "size": 3341001,
-  "sha256": "3c2d973b7358c5f131aa0769e4171eea037e59a830a0aeea2d54443942b75e46",
+  "file": "HOPE-v1.11.0-release.apk",
+  "size": 3343411,
+  "sha256": "004d49eb8bd03959ab82d19e2652389bee8d0ed0a3b22a4781ed0ad43bb7074c",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.10.0-release.apk",
-    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.10.0-release.apk"
+    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.11.0-release.apk",
+    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.11.0-release.apk"
   ]
 }

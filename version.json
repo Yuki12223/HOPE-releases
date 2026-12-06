@@ -1,19 +1,19 @@
 {
-  "version": "1.13.1",
-  "code": 74,
+  "version": "1.13.2",
+  "code": 75,
   "date": "2026-12-06",
-  "title": "致谢页液态化 · 应用内不再显示版本号",
+  "title": "开屏文字可以自己选",
   "notes": [
-    "应用内不再显示版本号与「第几版」，版本号只在内部继续递增",
-    "更新日志只保留最近这一版，更早的版本记录已归档到 GitHub 的「旧日志」",
-    "开发致谢页改成液态玻璃质感，贡献者卡片与引言重新排版",
-    "贡献者名字下方的内容重新润色"
+    "开屏动画里出现的那行字可以换：默认的 HOPE、三句固定的话，或者自己写一句（最多 240 个字符）",
+    "长句会自动换成多行居中排版，字号按长度分档，并多留出阅读时间",
+    "点一下屏幕可以跳过开屏",
+    "设置页底部恢复显示版本号（关于页与更新日志里仍不显示）"
   ],
-  "file": "HOPE-v1.13.1-release.apk",
-  "size": 3363068,
-  "sha256": "37e6c11665c95105520105795dd7d1ef8eb7d30a1a296cc85d1935bf63248ab9",
+  "file": "HOPE-v1.13.2-release.apk",
+  "size": 3366308,
+  "sha256": "30ee6efddfa53d246407612dbcad041d436dd4839007c058232d79bf837af7d1",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.13.1-release.apk",
-    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.13.1-release.apk"
+    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.13.2-release.apk",
+    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.13.2-release.apk"
   ]
 }

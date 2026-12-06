@@ -1,20 +1,20 @@
 {
-  "version": "1.12.9",
-  "code": 71,
+  "version": "1.12.10",
+  "code": 72,
   "date": "2026-12-06",
-  "title": "货币与汇率重做，数据底层打通",
+  "title": "安装被系统拦下时把路指明白",
   "notes": [
-    "汇率表改成「1 外币 = 多少基准货币」，基准货币不再是人民币时也一眼看懂",
-    "汇率来源看得见：参考汇率、手动修改、联网更新各带日期",
-    "切换基准货币时，预算、分类预算、场景预算、存钱目标、大额阈值会按汇率自动换算，不再出现预算条和实际支出对不上",
-    "新增外币账户余额折算一览，各币种余额和折算成基准货币的金额并排列出",
-    "切换基准货币前会先告诉你有哪几项金额会被换算，可以取消"
+    "拉起安装器后检查有没有真的跳走：被系统拦下时弹出引导，写明鸿蒙 + 卓易通要开哪个权限",
+    "下载进度显示在关于页「检查更新」那一行，不再只闪一句提示",
+    "下载线路全部失败时，逐条列出每条线路的原因，可选择用浏览器下载",
+    "下载 6 分钟没完成会提示去通知栏看进度，不再静默停止",
+    "重试最多 3 次，避免安装一直失败时弹窗关不掉"
   ],
-  "file": "HOPE-v1.12.9-release.apk",
-  "size": 3367199,
-  "sha256": "b3b63c9a662450431eb508e55992599a90d98682f00f1b540e789edda9339f64",
+  "file": "HOPE-v1.12.10-release.apk",
+  "size": 3369314,
+  "sha256": "32b8938a6851838886b32b90c1a14ac590bc77e9082d30536f4943a6db81bc30",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.12.9-release.apk",
-    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.12.9-release.apk"
+    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.12.10-release.apk",
+    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.12.10-release.apk"
   ]
 }

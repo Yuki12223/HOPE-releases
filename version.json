@@ -1,21 +1,19 @@
 {
-  "version": "1.13.0",
-  "code": 73,
+  "version": "1.13.1",
+  "code": 74,
   "date": "2026-12-06",
-  "title": "账单报告重做 + 收支可以不计入预算",
+  "title": "致谢页液态化 · 应用内不再显示版本号",
   "notes": [
-    "账单报告从一张图片改成可翻月份的报告页：概览、分类构成、大额支出 TOP5、账户支出、预算执行",
-    "报告概览新增记账天数、日均支出、储蓄率与支出环比",
-    "保存图片仍可用，图片内容与报告页一致",
-    "记账面板新增「不计入预算」开关：报销、代付这类钱不算进总预算和分类预算",
-    "不计入预算的记录在明细和报告里都有标记，预算页会说明被排除的笔数与金额",
-    "修掉报告标题多写一个月字的旧问题"
+    "应用内不再显示版本号与「第几版」，版本号只在内部继续递增",
+    "更新日志只保留最近这一版，更早的版本记录已归档到 GitHub 的「旧日志」",
+    "开发致谢页改成液态玻璃质感，贡献者卡片与引言重新排版",
+    "贡献者名字下方的内容重新润色"
   ],
-  "file": "HOPE-v1.13.0-release.apk",
-  "size": 3373615,
-  "sha256": "355c3a1c580426914a672e667121c057005e9d392d8ca3bcd6732555ab594c13",
+  "file": "HOPE-v1.13.1-release.apk",
+  "size": 3363068,
+  "sha256": "37e6c11665c95105520105795dd7d1ef8eb7d30a1a296cc85d1935bf63248ab9",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.13.0-release.apk",
-    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.13.0-release.apk"
+    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.13.1-release.apk",
+    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.13.1-release.apk"
   ]
 }

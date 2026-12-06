@@ -1,18 +1,19 @@
 {
-  "version": "1.12.5",
-  "code": 67,
+  "version": "1.12.6",
+  "code": 68,
   "date": "2026-12-06",
-  "title": "列表滚动不再丢内容 · 账号移到设置页顶部",
+  "title": "下载完自动安装 · 账号页改成个人主页",
   "notes": [
-    "修掉明细列表上下滑动时上面的内容会丢、刷新不及时的问题",
-    "光感高光不再挂在明细列表与消费日历这类长滚动内容上，也不再强制提升合成层",
-    "账号卡片移到设置页最顶部：显示当前账号名与密码状态，点一下切换或管理"
+    "检查更新下载完成后自动打开安装界面，不用再去点通知栏",
+    "还没有「安装未知应用」权限时，会先把你送到系统设置页",
+    "账号页改成个人主页：大头像、个性签名、记账天数 / 账单笔数 / 本月结余",
+    "账号可以换头像配色（6 套）和头像图案，签名限 24 字"
   ],
-  "file": "HOPE-v1.12.5-release.apk",
-  "size": 3359306,
-  "sha256": "37e1c35cacc60cc79f1fa605e9681587f43277f0a384606ca51674d44f22b922",
+  "file": "HOPE-v1.12.6-release.apk",
+  "size": 3362758,
+  "sha256": "0d1c5d2aa85f25d4e3095260bdf8877869573d83bfd4a463f0422b197cbcdfab",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.12.5-release.apk",
-    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.12.5-release.apk"
+    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.12.6-release.apk",
+    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.12.6-release.apk"
   ]
 }

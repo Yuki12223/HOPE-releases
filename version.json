@@ -1,19 +1,21 @@
 {
-  "version": "1.13.2",
-  "code": 75,
+  "version": "1.13.3",
+  "code": 76,
   "date": "2026-12-06",
-  "title": "开屏文字可以自己选",
+  "title": "下载进度不再卡在 0%",
   "notes": [
-    "开屏动画里出现的那行字可以换：默认的 HOPE、三句固定的话，或者自己写一句（最多 240 个字符）",
-    "长句会自动换成多行居中排版，字号按长度分档，并多留出阅读时间",
-    "点一下屏幕可以跳过开屏",
-    "设置页底部恢复显示版本号（关于页与更新日志里仍不显示）"
+    "修掉下载进度和通知栏对不上的问题：系统下载器拿不到总大小时，改用清单里写的安装包大小来算百分比",
+    "连总大小也拿不到时，不再显示 0%，改成显示已下载的字节数",
+    "下载请求不再让服务端压缩传输，这样才有准确的总大小",
+    "线路排队约 10 秒没开始、或字节数约 10 秒没涨，会自动停掉旧任务换下一条线路",
+    "换线路前先停掉旧任务，通知栏里不再留一堆进度各不相同的下载",
+    "系统把下载暂停时直接说明原因，不再干等"
   ],
-  "file": "HOPE-v1.13.2-release.apk",
-  "size": 3366308,
-  "sha256": "30ee6efddfa53d246407612dbcad041d436dd4839007c058232d79bf837af7d1",
+  "file": "HOPE-v1.13.3-release.apk",
+  "size": 3367858,
+  "sha256": "6d059b78e8d3986f3ce4938581175f465916c0394f26132e6df463c1d6c27117",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.13.2-release.apk",
-    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.13.2-release.apk"
+    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.13.3-release.apk",
+    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.13.3-release.apk"
   ]
 }

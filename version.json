@@ -1,0 +1,19 @@
+{
+  "version": "1.0.58",
+  "code": 59,
+  "date": "2026-12-06",
+  "title": "新增检查更新",
+  "notes": [
+    "「设置 → 关于」里新增「检查更新」，点一下联网查有没有新版本",
+    "有新版会弹出更新说明，点「下载」用系统浏览器打开，装不装由你决定",
+    "检查更新只下载版本信息，不会上传任何记账数据",
+    "两条线路同时查询（国内加速与直连），一条不通会自动用另一条"
+  ],
+  "file": "HOPE-v1.0.58-release.apk",
+  "size": 3341919,
+  "sha256": "96ecd4dd3d1a3e509913eb2fee5f081980b084f09d96b57089370d07ee96c95e",
+  "urls": [
+    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.0.58-release.apk",
+    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.0.58-release.apk"
+  ]
+}

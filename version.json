@@ -1,19 +1,20 @@
 {
-  "version": "1.12.2",
-  "code": 64,
+  "version": "1.12.3",
+  "code": 65,
   "date": "2026-12-06",
-  "title": "下载跟着能通的线路走",
+  "title": "光感特效不再闪",
   "notes": [
-    "检查更新改为 7 条线路同时请求，含国内可达的镜像；任意一条通了就能查到",
-    "有新版时立刻返回，不再等慢的线路；都不高于本机时才等齐取最新的一份",
-    "清单从哪条线路取到，安装包就从同一条线路下载（WiFi 屏蔽主站时也能下）",
-    "失败时提示「当前网络连不上更新服务器，可换移动数据再试」"
+    "传感器读数加低通滤波，陀螺仪的微小抖动不再让高光跟着抖",
+    "加死区：手不动时高光完全静止；收敛后动画循环停下，不再常驻",
+    "更新频率从每秒 60 次降到 30 次",
+    "高光只留在卡片上：去掉弹层、记账键、底部导航（这几处每帧重绘面积大，是整屏闪的来源）",
+    "收不到陀螺仪的设备保持静止，不再自动漂移"
   ],
-  "file": "HOPE-v1.12.2-release.apk",
-  "size": 3355260,
-  "sha256": "997caf60775bf3673a97a9ff1471b3e6eeb6708a190daf83fac10c3d172add48",
+  "file": "HOPE-v1.12.3-release.apk",
+  "size": 3355778,
+  "sha256": "c5ebb98d8687d50fbc403c43a76ec217e04bcc390fdc2583427bcbc37f4ffa16",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.12.2-release.apk",
-    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.12.2-release.apk"
+    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.12.3-release.apk",
+    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.12.3-release.apk"
   ]
 }

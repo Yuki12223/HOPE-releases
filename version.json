@@ -1,20 +1,19 @@
 {
-  "version": "1.12.0",
-  "code": 62,
+  "version": "1.12.1",
+  "code": 63,
   "date": "2026-12-06",
-  "title": "本机账号 · 界面光感特效 · 致谢页重做",
+  "title": "检查更新更稳：多条线路",
   "notes": [
-    "新增本机账号：可以注册多个账号，各自的账本完全独立；账号、账本、密码都只存在这台手机上",
-    "设置 → 更多设置 → 账号：注册、切换、改名、设密码、退出登录、删除账号",
-    "原有账本自动挂到默认账号名下，不用做任何操作；升级前的原始数据另外保留一份",
-    "界面光感特效：玻璃高光随手机倾斜移动，可在外观设置里关掉",
-    "开发致谢独立成页：五位贡献者的名字、角色与那句话保持不变"
+    "检查更新改为 7 条线路同时请求，含国内可达的镜像；任意一条通了就能查到",
+    "有新版时立刻返回，不再等慢的线路；都不高于本机时才等齐取最新的一份",
+    "下载链接由应用按版本号拼到官方仓库，不采用清单里给的地址",
+    "失败时提示「当前网络连不上更新服务器，可换移动数据再试」"
   ],
-  "file": "HOPE-v1.12.0-release.apk",
-  "size": 3353822,
-  "sha256": "f06b92a9a4191eda8da760114472416b5897e0f76d1fd05ae26cca6ca907f4c9",
+  "file": "HOPE-v1.12.1-release.apk",
+  "size": 3354900,
+  "sha256": "e04f2cbcab08cc4ce18c190bc122d9ba2d88e0ed36991035a8cc09ac07d9d918",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.12.0-release.apk",
-    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.12.0-release.apk"
+    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.12.1-release.apk",
+    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.12.1-release.apk"
   ]
 }

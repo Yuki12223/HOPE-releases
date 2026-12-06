@@ -1,20 +1,19 @@
 {
-  "version": "1.12.3",
-  "code": 65,
+  "version": "1.12.4",
+  "code": 66,
   "date": "2026-12-06",
-  "title": "光感特效不再闪",
+  "title": "更新提醒与下载更好用",
   "notes": [
-    "传感器读数加低通滤波，陀螺仪的微小抖动不再让高光跟着抖",
-    "加死区：手不动时高光完全静止；收敛后动画循环停下，不再常驻",
-    "更新频率从每秒 60 次降到 30 次",
-    "高光只留在卡片上：去掉弹层、记账键、底部导航（这几处每帧重绘面积大，是整屏闪的来源）",
-    "收不到陀螺仪的设备保持静止，不再自动漂移"
+    "每次打开应用都会查一次新版，不再是每天最多一次；查不到不出声，下次打开再试",
+    "你点了「稍后」，当天不再提醒",
+    "安装包改为应用内下载（用系统下载器），不走浏览器；一条线路失败自动换下一条",
+    "从后台回到前台时也会查一次（距上次超过一小时）"
   ],
-  "file": "HOPE-v1.12.3-release.apk",
-  "size": 3355778,
-  "sha256": "c5ebb98d8687d50fbc403c43a76ec217e04bcc390fdc2583427bcbc37f4ffa16",
+  "file": "HOPE-v1.12.4-release.apk",
+  "size": 3358610,
+  "sha256": "a77c2636971c0f0ee475d1cad05a122129829aaafebbfe26162b9adc9dd5b5b0",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.12.3-release.apk",
-    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.12.3-release.apk"
+    "https://cdn.jsdelivr.net/gh/Yuki12223/HOPE-releases@main/HOPE-v1.12.4-release.apk",
+    "https://github.com/Yuki12223/HOPE-releases/raw/main/HOPE-v1.12.4-release.apk"
   ]
 }
